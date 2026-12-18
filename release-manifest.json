@@ -1,0 +1,33 @@
+{
+  "distribution": "mcp-pandocx",
+  "version": "1.2.0",
+  "platform": "windows-x64",
+  "python_series": "3.13",
+  "host_requirements": {
+    "uv": "required on PATH",
+    "java": ">=21",
+    "node": ">=22"
+  },
+  "modes": [
+    "validated",
+    "latest"
+  ],
+  "validated": {
+    "pandoc": "3.9",
+    "mcp-pandoc": "0.11.1",
+    "plantuml": "1.2026.10",
+    "mermaid-cli": "12.2.0",
+    "xlsxwriter": "3.3.6",
+    "browser": "Chrome Headless Shell 158.0.8127.88"
+  },
+  "conversion_source_sha256": {
+    "server.py": "6c6f40e8319bc51586e8a7848d202c7536fad2427bf4e405d063391daf5a95fb",
+    "office_svg.py": "5cdccfb0df959b30326c9d5a9205e9bcc31eb35abfd173179c1f9bc62200b60a",
+    "excel_writer.py": "6c6a7877845be6122e92ce1c616ac58a79defab3f1163dea09370f42c36da552",
+    "excel_svg.py": "b107d7842d356a17b156e347deb7e03db348311133f1d4ae5b0f8f48c7733b9b",
+    "configure.py": "05611446e939559c5b9ba7ec53b740a88dd8c625bde66c2ef53cdf403bf34166"
+  },
+  "distribution_kind": "git-online",
+  "network_required": true,
+  "mcp_name": "pandocx"
+}

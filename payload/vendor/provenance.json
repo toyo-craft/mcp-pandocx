@@ -1,0 +1,28 @@
+{
+  "diagram": {
+    "repository": "https://github.com/pandoc-ext/diagram",
+    "commit": "5aaf35e6f775ddf501045fe28b03642ee73db2f4",
+    "upstream_sha256": "856a957f5d188aaaeb6b0f080011092b8c5adbffb00f02023b46de9f29746cef",
+    "local_sha256": "bb4364692c5358a2b7a24895d7c28cf1afbafcf060a29f501c2ea5e67afd5828",
+    "patch": "diagram-windows.patch"
+  },
+  "plantuml": {
+    "version": "v1.2026.10",
+    "url": "https://github.com/plantuml/plantuml/releases/download/v1.2026.10/plantuml.jar",
+    "sha256": "e9bc9e6b2eb715e8c0c929f3dcb5fc1923be13f37599b09c293c66d354e88686",
+    "license": "GPL; source: https://github.com/plantuml/plantuml/tree/v1.2026.10"
+  },
+  "mcp-pandoc": {
+    "version": "0.11.1",
+    "repository": "https://github.com/vivekVells/mcp-pandoc",
+    "license": "MIT"
+  },
+  "pandoc": {
+    "version": "3.9",
+    "package": "pypandoc-binary 1.17"
+  },
+  "mermaid-cli": {
+    "version": "12.2.0",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": "1.2.0",
+  "mcp_name": "pandocx",
+  "generated_at": "2026-12-18T09:21:30.684348+00:00",
+  "validated_online_install": "passed",
+  "docx_pptx_xlsx_all_seven_diagram_notations": "passed",
+  "stable_launcher_and_advertised_server_name": "passed",
+  "distribution_unit_tests": 9,
+  "coexists_with_pandoc": "passed",
+  "git_metadata_excluded_from_deployment": "passed",
+  "conversion_algorithms": "retained; identity and configuration keys updated",
+  "unverified": [
+    "Office application visual inspection and vector zoom",
+    "Actual UI operation in every MCP client",
+    "Another clean PC",
+    "Latest dependency mode was verified in preceding 1.1.0; not rerun for the identity-only changes"
+  ]
+}

@@ -1,0 +1,43 @@
+--- upstream/diagram.lua
++++ filters/diagram.lua
+@@ -78,17 +78,23 @@
+ 
+ --- Reads the contents of a file.
+ local function read_file (filepath)
+-  local fh = io.open(filepath, 'rb')
+-  local contents = fh:read('a')
+-  fh:close()
+-  return contents
++  -- Windows Lua io.open cannot open UTF-8 directory names. Pandoc's
++  -- with_working_directory uses Unicode-aware filesystem APIs.
++  return with_working_directory(pandoc.path.directory(filepath), function ()
++    local fh = assert(io.open(pandoc.path.filename(filepath), 'rb'))
++    local contents = fh:read('a')
++    fh:close()
++    return contents
++  end)
+ end
+ 
+ --- Writes the contents into a file at the given path.
+ local function write_file (filepath, content)
+-  local fh = io.open(filepath, 'wb')
+-  fh:write(content)
+-  fh:close()
++  return with_working_directory(pandoc.path.directory(filepath), function ()
++    local fh = assert(io.open(pandoc.path.filename(filepath), 'wb'))
++    fh:write(content)
++    fh:close()
++  end)
+ end
+ 
+ --- Like `pandoc.pipe`, but allows "multi word" paths:
+@@ -158,7 +164,8 @@
+         write_file(infile, code)
+         pipe(
+           self.execpath or 'mmdc',
+-          {"--pdfFit", "--input", infile, "--output", outfile},
++          -- Mermaid CLI 12 fits PDFs by default and removed --pdfFit.
++          {"--input", infile, "--output", outfile},
+           ''
+         )
+         return read_file(outfile), mime_type
